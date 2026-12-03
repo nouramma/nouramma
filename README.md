@@ -31,7 +31,7 @@ I study cybersecurity engineering and work across **web application security, ac
 ### Recognition
 
 <div align="center">
-  <img src="assets/depi-top-achiever-2026.webp" width="820" alt="Group recognition ceremony for DEPI Top Achievers with Egypt's Minister of Communications and Information Technology; Nour is at the far right" />
+  <img src="https://raw.githubusercontent.com/nouramma/nouramma/main/assets/depi-top-achiever-2026.webp" width="820" alt="Group recognition ceremony for DEPI Top Achievers with Egypt's Minister of Communications and Information Technology; Nour is at the far right" />
   <br />
   <sub>DEPI Top Achiever recognition, 2026 · with H.E. Eng. Raafat Hindy, Egypt's Minister of Communications and Information Technology. I am at the far right.</sub>
 </div>
